@@ -7,13 +7,13 @@
 
 - 🔭 I’m currently working on [K-12 Institution ERP Solution](https://dayspringacademy.co/)
 
-- 🌱 I’m currently learning **React Native** & **DSA**
+- 🌱 I’m currently learning **React Native**, **DSA** & **AWS**
 
 - 👨‍💻 All of my projects are available at [https://www.firstminster.dev/](https://www.firstminster.dev/)
 
 - 💬 Ask me about **Javascript, ReactJs**
 
-- 📫 How to reach me **promiseharrycyber@gmail.com**
+- 📫 How to reach me **chipromiseharry@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
